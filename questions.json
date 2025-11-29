@@ -1,0 +1,214 @@
+{
+  "heading": "Literary Devices Part 1",
+  "topics": [
+    {
+      "heading": "Literary Devices Part 1",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Identify the device used in the sentence:",
+      "<br>“He fought with a calm mind in a world drowning in panic.”"
+    ],
+    "options": [
+      { "text": "Antithesis" },
+      { "text": "Juxtaposition" },
+      { "text": "Chiasmus" },
+      { "text": "Hyperbole" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which line contains Antithesis?"
+    ],
+    "options": [
+      { "text": "“She built bridges where others built walls.”" },
+      { "text": "“The clouds moved silently over the restless earth.”" },
+      { "text": "“Time slipped quietly through the loud corridors.”" },
+      { "text": "“Every whispered secret grew louder in the silence.”" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Identify the literary device:",
+      "<br>“He mastered the art of listening, yet listening mastered him.”"
+    ],
+    "options": [
+      { "text": "Paradox" },
+      { "text": "Chiasmus" },
+      { "text": "Juxtaposition" },
+      { "text": "Antithesis" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Which of the following uses Juxtaposition?"
+    ],
+    "options": [
+      { "text": "“Her voice broke the silence that had settled like dust on the room.”" },
+      { "text": "“He lost the battle but won the lesson.”" },
+      { "text": "“They walked through the ruins of yesterday toward the hopes of tomorrow.”" },
+      { "text": "“Speak with courage, or be silenced by fear.”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Choose the sentence that uses Chiasmus."
+    ],
+    "options": [
+      { "text": "“The city shaped his dreams, and his dreams shaped the city.”" },
+      { "text": "“Light clashed with darkness along the riverbank.”" },
+      { "text": "“He wanted comfort, she wanted victory.”" },
+      { "text": "“Hope rose while fear fell.”" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which sentence shows Antithesis, NOT juxtaposition or chiasmus?"
+    ],
+    "options": [
+      { "text": "“He remembered everything; she chose to forget.”" },
+      { "text": "“The cold sun shone over the warm earth.”" },
+      { "text": "“She breathed in despair and breathed out determination.”" },
+      { "text": "“You learn to lead by learning to follow.”" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Identify the device:",
+      "<br>“They painted dreams onto broken walls, mixing hope with decay.”"
+    ],
+    "options": [
+      { "text": "Chiasmus" },
+      { "text": "Juxtaposition" },
+      { "text": "Antithesis" },
+      { "text": "Personification" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which line uses Chiasmus?"
+    ],
+    "options": [
+      { "text": "“Her failures taught her strength, and her strength redefined her failures.”" },
+      { "text": "“The storm raged outside while calm settled inside.”" },
+      { "text": "“He lived in shadows but dreamed of light.”" },
+      { "text": "“Truth whispers while lies shout.”" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following is NOT an example of Juxtaposition?"
+    ],
+    "options": [
+      { "text": "“The royal crown lay forgotten beside a peasant’s cap.”" },
+      { "text": "“Her laughter clashed with the room’s heavy silence.”" },
+      { "text": "“He chose honesty, while she chose deception.”" },
+      { "text": "“A fragile leaf rested on a rusted iron gate.”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Identify the literary device:",
+      "<br>“He held her future in his hands, and his hands trembled at the future.”"
+    ],
+    "options": [
+      { "text": "Antithesis" },
+      { "text": "Chiasmus" },
+      { "text": "Juxtaposition" },
+      { "text": "Metonymy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the sentence with the correct option:",
+      "<br>Despite his efforts to explain the situation, the council continued to _______ him for the decision they believed was careless."
+    ],
+    "options": [
+      { "text": "Bondman" },
+      { "text": "Raise the roof" },
+      { "text": "Censure" },
+      { "text": "Under one roof" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What is the meaning of the word Bondman?"
+    ],
+    "options": [
+      { "text": "A person who dances in ceremonies" },
+      { "text": "A person bound in servitude or slavery" },
+      { "text": "A person who criticises others" },
+      { "text": "A person who sacrifices himself for a cause" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Complete the following sentence correctly:",
+      "<br>In honour of the fallen hero, the townspeople _______ a statue to remind future generations of his bravery."
+    ],
+    "options": [
+      { "text": "Under one roof" },
+      { "text": "Immolated" },
+      { "text": "Raise the roof" },
+      { "text": "Censure" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Fill in the blank to complete the sentence:",
+      "<br>With three families living ________, the house quickly became crowded but lively."
+    ],
+    "options": [
+      { "text": "Immolated" },
+      { "text": "Under one roof" },
+      { "text": "Censure" },
+      { "text": "Bondman" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "What does the idiom Raise the roof mean?"
+    ],
+    "options": [
+      { "text": "To heavily criticise someone in public" },
+      { "text": "To gather many people in one place" },
+      { "text": "To celebrate loudly or make a lot of noise" },
+      { "text": "To sacrifice something important" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
